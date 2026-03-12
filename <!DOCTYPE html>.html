@@ -1,62 +1,62 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>CSS Experiment - Online Book Store</title>
+<title>Experiment 3 - CSS Web Page</title>
 
 <style>
 
 /* Page background image */
 body{
-    background-image:url("background.jpg");
+    background-image:url("https://images.unsplash.com/photo-1512820790803-83ca734da794");
     background-size:cover;
-    font-family:Arial, Helvetica, sans-serif;
-    cursor:url("cursor.png"), auto;
+    font-family:Arial;
+    cursor:crosshair;
 }
 
 /* Font and text styles */
 h1{
-    text-align:center;
     color:darkblue;
+    text-align:center;
     font-size:40px;
+    font-family:Georgia;
 }
 
 p{
+    color:white;
     font-size:18px;
     font-style:italic;
-    color:darkgreen;
 }
 
 /* Link styles */
 a:link{
-    color:red;
+    color:yellow;
     text-decoration:none;
 }
 
 a:visited{
-    color:purple;
+    color:lightgreen;
 }
 
 a:hover{
-    color:orange;
+    color:red;
     text-decoration:underline;
 }
 
 /* Element with background image */
-.bookbox{
+.book{
     width:300px;
     height:150px;
-    background-image:url("book.jpg");
+    background-image:url("https://images.unsplash.com/photo-1495446815901-a7297e633e8d");
     background-size:cover;
     color:white;
-    padding:10px;
-    margin:20px;
-    font-weight:bold;
+    padding:15px;
+    border:3px solid white;
 }
 
 /* Layers */
 .layer1{
     position:absolute;
-    top:350px;
+    top:320px;
     left:120px;
     background-color:yellow;
     padding:20px;
@@ -65,8 +65,8 @@ a:hover{
 
 .layer2{
     position:absolute;
-    top:380px;
-    left:150px;
+    top:350px;
+    left:160px;
     background-color:lightblue;
     padding:20px;
     z-index:2;
@@ -79,13 +79,13 @@ a:hover{
 
 <h1>Online Book Store</h1>
 
-<p>This page demonstrates different CSS features.</p>
+<p>This page demonstrates CSS styles such as fonts, background images, links, layers and cursor.</p>
 
-<a href="#">Go to Catalogue</a>
+<a href="#">Visit Catalogue</a>
 
 <br><br>
 
-<div class="bookbox">
+<div class="book">
 Book Section (Element with background image)
 </div>
 
@@ -94,7 +94,7 @@ Layer 1
 </div>
 
 <div class="layer2">
-Layer 2 (Appears above Layer 1)
+Layer 2 (Above Layer 1)
 </div>
 
 </body>
