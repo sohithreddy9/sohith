@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Experiment - Online Book Store</title>
+
+<style>
+
+/* Page background image */
+body{
+    background-image:url("background.jpg");
+    background-size:cover;
+    font-family:Arial, Helvetica, sans-serif;
+    cursor:url("cursor.png"), auto;
+}
+
+/* Font and text styles */
+h1{
+    text-align:center;
+    color:darkblue;
+    font-size:40px;
+}
+
+p{
+    font-size:18px;
+    font-style:italic;
+    color:darkgreen;
+}
+
+/* Link styles */
+a:link{
+    color:red;
+    text-decoration:none;
+}
+
+a:visited{
+    color:purple;
+}
+
+a:hover{
+    color:orange;
+    text-decoration:underline;
+}
+
+/* Element with background image */
+.bookbox{
+    width:300px;
+    height:150px;
+    background-image:url("book.jpg");
+    background-size:cover;
+    color:white;
+    padding:10px;
+    margin:20px;
+    font-weight:bold;
+}
+
+/* Layers */
+.layer1{
+    position:absolute;
+    top:350px;
+    left:120px;
+    background-color:yellow;
+    padding:20px;
+    z-index:1;
+}
+
+.layer2{
+    position:absolute;
+    top:380px;
+    left:150px;
+    background-color:lightblue;
+    padding:20px;
+    z-index:2;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Online Book Store</h1>
+
+<p>This page demonstrates different CSS features.</p>
+
+<a href="#">Go to Catalogue</a>
+
+<br><br>
+
+<div class="bookbox">
+Book Section (Element with background image)
+</div>
+
+<div class="layer1">
+Layer 1
+</div>
+
+<div class="layer2">
+Layer 2 (Appears above Layer 1)
+</div>
+
+</body>
+</html>
